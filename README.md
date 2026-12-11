@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Risgi Okta</h1>
+  <h1>Tama</h1>
   <p>
     <strong>Computer Science Undergraduate</strong> &bull; Backend, Desktop GUI &amp; Web Development
   </p>
